@@ -225,7 +225,7 @@
 
   /* ---------- 6. プロフィール ---------- */
   .profile { display: grid; gap: 28px; }
-  .profile .photo { aspect-ratio: 4 / 3; }
+  .profile .photo { aspect-ratio: 1 / 1; max-width: 320px; width: 100%; margin: 0 auto; background: #faf7f2; border-radius: 50%; box-shadow: 0 0 0 6px #fff, 0 16px 40px rgba(11,63,36,.12); }  /* 2026-12-13 担当者イラストは正方形→丸く切り抜く */
   .profile .photo .fig { width: 26%; }
   .roles { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 16px; }
   .roles li { background: var(--teal-tint); color: var(--teal-deep); padding: 3px 12px; font-size: 13px; font-weight: 700; }
@@ -882,11 +882,11 @@ function lpImgFallback(img) {
       <h2>完璧な毎日じゃなくていい<br>あなたの現実から<br>一緒に変えていく</h2>
     </div>
     <div class="profile">
-      <div class="photo"><span class="cap">写真（仮）：担当者</span><span class="fig"></span><img class="ph-img" src="assets/lp/profile.jpg" alt="担当者" loading="lazy" onerror="lpImgFallback(this)"></div>
+      <div class="photo"><span class="cap">写真（仮）：担当者</span><span class="fig"></span><img class="ph-img" src="assets/lp/profile.jpg" alt="担当者のイラスト" loading="lazy" onerror="lpImgFallback(this)"></div>
       <div>
         <ul class="roles"><li>栄養士</li><li>フルタイムの会社員</li><li>ボディメイク実践者</li></ul>
         <p>うまくいかなかった日も、まずは気持ちを受け止めます。そのうえで、栄養の知識をもとに、あなたの生活に合わせた次の一手を先回りして考えます。</p>
-        <p class="note">※資格の正式な表記・経歴・写真は、掲載前に確認して差し替えます。</p>
+        <p class="note">※担当者はイラストで表示しています。資格の正式な表記・経歴は、掲載前に確認して差し替えます。</p>
       </div>
     </div>
     <div class="bracket usp-wrap"><span class="c2"></span>
