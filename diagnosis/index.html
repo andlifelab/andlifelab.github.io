@@ -217,6 +217,15 @@
     #screen-quiz .wrap { width: 100%; }
     .q-text { font-size: 24px; }
   }
+
+  /* 2026-12-13 LINEで無料相談：準備中の札をボタンに重ねる（リンクは友だち追加のまま動く） */
+  .soon { position: relative; overflow: visible; }
+  .soon::before {
+    content: "準備中"; position: absolute; top: -11px; right: 12px; z-index: 2;
+    background: var(--forest, #0b3f24); color: var(--lime, #c9f36b); font-size: 11px; font-weight: 900; letter-spacing: .12em;
+    line-height: 1; padding: 5px 9px 5px 10px; border-radius: 999px; box-shadow: 0 4px 10px rgba(0,0,0,.18); pointer-events: none;
+  }
+  .head-link.soon::before, .s-line.soon::before { top: -9px; right: -6px; font-size: 10px; padding: 4px 7px 4px 8px; }
 </style>
 <script>
 // 写真：.jpg → .png の順で探し、どちらもなければ枠ごと消す
@@ -245,7 +254,7 @@ function dgImgFallback(img) {
 <div class="preview-bar" role="note"><strong>TEST</strong>開発中・テスト版です。LINEの友だち追加はできますが、無料相談の予約・お申し込みはまだできません。</div>
 
 
-<header class="site-head"><div class="wrap"><div class="logo"><img class="logo-img" src="../assets/lp/logo-script-h120.png" alt="&amp;life" width="76" height="40"></div><a class="head-link" id="head-line" href="#" target="_blank" rel="noopener">LINEで無料相談</a></div></header>
+<header class="site-head"><div class="wrap"><div class="logo"><img class="logo-img" src="../assets/lp/logo-script-h120.png" alt="&amp;life" width="76" height="40"></div><a class="head-link soon" id="head-line" href="#" target="_blank" rel="noopener">LINEで無料相談</a></div></header>
 
 <!-- ===== トップ ===== -->
 <section class="screen active" id="screen-top">
@@ -342,7 +351,7 @@ function dgImgFallback(img) {
           <li><b>03</b><span>追加は無料。<strong>いつでもブロック・解除</strong>できます</span></li>
         </ol>
       </div>
-      <a class="btn line" id="line-btn" href="#" target="_blank" rel="noopener">LINEで無料相談する</a>
+      <a class="btn line soon" id="line-btn" href="#" target="_blank" rel="noopener">LINEで無料相談する</a>
       <p class="note" id="line-note"></p>
       <button class="btn ghost" id="retry-btn" style="margin-top:16px">もう一度診断する</button>
       <p style="margin:20px 0 0"><a class="to-service" href="../">毎週の面談とLINEで伴走するサービスを見る →</a></p>
