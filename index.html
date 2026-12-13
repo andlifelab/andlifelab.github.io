@@ -229,6 +229,11 @@
   .profile .photo .fig { width: 26%; }
   .roles { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 16px; }
   .roles li { background: var(--teal-tint); color: var(--teal-deep); padding: 3px 12px; font-size: 13px; font-weight: 700; }
+  .career { list-style: none; margin: 18px 0 14px; padding: 0 0 0 18px; position: relative; display: grid; gap: 10px; }
+  .career::before { content: ""; position: absolute; left: 4px; top: 8px; bottom: 8px; width: 1px; background: var(--line); }
+  .career li { position: relative; display: grid; grid-template-columns: 4.6em 1fr; gap: 10px; font-size: 14px; line-height: 1.7; }
+  .career li::before { content: ""; position: absolute; left: -18px; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--white); border: 2px solid var(--teal); }
+  .career b { font-family: "Montserrat", "Noto Sans JP", sans-serif; font-size: 13px; color: var(--teal-deep); }
   .usp-wrap { color: var(--ink); margin: 32px 0 8px; }
   .usp { font-size: 20px; font-weight: 900; line-height: 1.8; color: var(--teal); margin: 0; }
 
@@ -886,7 +891,16 @@ function lpImgFallback(img) {
       <div>
         <ul class="roles"><li>栄養士</li><li>フルタイムの会社員</li><li>ボディメイク実践者</li></ul>
         <p>うまくいかなかった日も、まずは気持ちを受け止めます。そのうえで、栄養の知識をもとに、あなたの生活に合わせた次の一手を先回りして考えます。</p>
-        <p class="note">※担当者はイラストで表示しています。資格の正式な表記・経歴は、掲載前に確認して差し替えます。</p>
+        <!-- 経歴（仮・2026-12-13）：06・07・03の資料から。会社名と体調の詳細は公開向けにぼかしている。掲載前に本人確認 -->
+        <ol class="career">
+          <li><b>学生時代</b><span>サッカーとハンドボールに打ち込む。ハンドボール部では主将として都ベスト8</span></li>
+          <li><b>新卒</b><span>建材の営業職として社会人に。外回り・会食・残業の毎日</span></li>
+          <li><b>2020</b><span>仕事と生活の両立がうまくいかず、体調と体型を崩す。夏から運動を再開</span></li>
+          <li><b>2021</b><span>ベストボディ・ジャパン東京大会に出場。栄養を学ぶため専門学校へ</span></li>
+          <li><b>2023</b><span>栄養士の資格を取得</span></li>
+          <li><b>現在</b><span>フルタイムで営業職を続けながら、外食中心の生活で体づくりを実践中</span></li>
+        </ol>
+        <p class="note">※担当者はイラストで表示しています。経歴・資格の表記は、掲載前に確認して差し替えます。</p>
       </div>
     </div>
     <div class="bracket usp-wrap"><span class="c2"></span>
